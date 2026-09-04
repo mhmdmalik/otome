@@ -1,4 +1,4 @@
-const BASE_URL = (process.env.BASE_URL || "https://dev.otome.in/api").replace(/\/$/, "");
+const BASE_URL = (process.env.BASE_URL).replace(/\/$/, "");
 
 function extractToken(source) {
   if (!source) return null;
